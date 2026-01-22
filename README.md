@@ -4,6 +4,7 @@
 
 ``` json
 {
+  "purveyor_id": 12,
   "items": [
     { "client_product_id": 201, "quantity": 5 },
     { "client_product_id": 202, "quantity": 10 }
@@ -23,6 +24,7 @@ identifikatori\
 ``` json
 {
   "success": true,
+  "purveyor_id": 12,
   "results": [
     {
       "client_product_id": 201,
