@@ -55,6 +55,8 @@ identifikatori\
   ------------------------- ---------------------------- ------------------------------------------
   `success`                 Tekshirish muvaffaqiyatli    `true` --- muvaffaqiyatli, `false` ---
                             bo'lganligini bildiradi      xatolik
+                            
+  `purveyor_id`             klint id
 
   `results`                 Har bir so'rov bo'yicha      Har bir `client_product_id` uchun alohida
                             natijalar ro'yxati           natija mavjud
